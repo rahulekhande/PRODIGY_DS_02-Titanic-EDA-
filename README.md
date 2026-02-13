@@ -1,54 +1,81 @@
-\# PRODIGY\_DS\_02 - Titanic EDA
+# Prodigy InfoTech Data Science Internship  
+## Task 02: Titanic Exploratory Data Analysis (EDA)
 
+## Overview  
 
+This project focuses on performing Exploratory Data Analysis (EDA) on the Titanic dataset to identify survival patterns and understand the factors that influenced passenger survival.
 
-\## Task Description
+Using data cleaning and visualization techniques, the analysis explores relationships between survival status and various features such as gender and age.
 
-This task involves Exploratory Data Analysis (EDA) on the Titanic dataset.
+## Dataset  
 
+The dataset used is the Titanic dataset, which contains passenger details such as:
 
+- PassengerId  
+- Pclass  
+- Name  
+- Sex  
+- Age  
+- SibSp  
+- Parch  
+- Fare  
+- Embarked  
+- Survived  
 
-\## Dataset
+The target variable is:
+- Survived (0 = No, 1 = Yes)
 
-Titanic dataset containing passenger information (age, gender, survival, etc.).
+## Tools & Libraries Used  
 
+- Python  
+- Jupyter Notebook  
+- Pandas (Data manipulation & cleaning)  
+- Matplotlib (Basic visualizations)  
+- Seaborn (Statistical data visualization)  
 
+##  Analysis Performed  
 
-\## Analysis
+### 1️) Data Cleaning  
 
-\- Checked for missing data
+- Checked for missing values  
+- Identified null values in Age and other columns  
+- Understood dataset structure  
 
-\- Survival analysis based on gender
+### 2️) Survival Analysis by Gender  
 
-\- Survival analysis based on age
+- Compared survival rates between male and female passengers  
+- Visualized survival distribution using count plots  
 
+Insight:  
+Female passengers had a significantly higher survival rate compared to males.
 
+### 3️) Survival Analysis by Age  
 
-\## Visualizations
+- Analyzed how age influenced survival probability  
+- Used histograms and distribution plots  
 
-\- Missing Data
+Insight:  
+Children had relatively higher survival chances compared to adults.
 
-\- Survive vs Gender
+## Visualizations Created  
 
-\- Survive vs Age
+- Missing Data Visualization  
+- Survival vs Gender Count Plot  
+- Survival vs Age Distribution  
 
+## Key Insights  
 
+- Gender was a strong factor in survival outcomes.  
+- Age also influenced survival, especially for younger passengers.  
+- Data visualization helps in identifying patterns clearly.  
 
-\## Tools Used
+## Conclusion  
 
-\- Python
+This task demonstrates basic data cleaning and exploratory data analysis techniques using Python.
 
-\- Pandas
+EDA helps in understanding dataset structure, detecting patterns, and preparing data for further machine learning modeling.
 
-\- Matplotlib
+---
 
-\- Seaborn
-
-
-
-\## Conclusion
-
-This task demonstrates basic data cleaning and exploratory data analysis using Python.
-
-
+## 📂 Project Structure  
 
